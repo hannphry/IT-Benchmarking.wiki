@@ -1,4 +1,5 @@
-# Process mining on the loan application process of a Dutch Financial Institute Seite 1:
+# Process mining on the loan application process of a Dutch Financial Institute 
+Seite 1:
 - Financial institutes experience increased competition from Financial Technology Firms (FinTechs)
 - Resist the new competitors with enhanced customer experience
     - Streamline the loan process
