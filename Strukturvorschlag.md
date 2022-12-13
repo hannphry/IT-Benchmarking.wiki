@@ -36,7 +36,8 @@ Vorschlag Hendrik:
 * * 3.3 Empfänger und Produzenten von Kennzahlen
 * * * 3.3.1 Auf OLTP Ebene
 * * * 3.3.2 Auf OLAP Ebene
-* * 3.4 Auswertungsdimensionen
+* * * 3.3.3 Auswertungsdimensionen
+* * 3.4 Kennzahlensystem im Process Mining Kontext mit Jupyter Notebooks
 * 4 Anforderungen an Financial Process Mining
 * 5 Herausforderungen
 * 6 Analysesoftware / Process Mining Software
