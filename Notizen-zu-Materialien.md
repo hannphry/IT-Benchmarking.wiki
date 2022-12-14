@@ -1,1 +1,0 @@
-Hier stehen die Notizen zu den Materialien.
