@@ -23,7 +23,7 @@
 
 ***
 
-Vorschlag Hendrik:
+Vorschlag:
 * 1 Motivation
 * 2 Process Mining in finanzwirtschaftlichen Prozessen
 * * 2.1 Finanzwirtschaftliche Prozesse
