@@ -1,3 +1,5 @@
+
+
 # Process mining on the loan application process of a Dutch Financial Institute 
 Seite 1:
 - Financial institutes experience increased competition from Financial Technology Firms (FinTechs)
@@ -171,9 +173,26 @@ Seite 252:
 - There is not much to detect specific problems at resource, product level
 
 
-# Process Mining for Financial Auditing - Process mining handbook
+# Process Mining for Financial Auditing - Process mining handbook 
+[Quelle](https://ieeexplore.ieee.org/document/7277120)
+- The International Standard for Auditing (ISA)
+    - Geschäftsprozesse und verbundene Informationssysteme müssen durch den Auditor verstanden werden:
+    - "The auditor shall obtain an understanding of the information system, including the related business processes, relevant to financial reporting"
+- Er muss also das "Große-Ganze" verstehen, aber nicht wissen wie jeder minimale Prozessschritt funktioniert
+- Aber selbst das Verstehen von Geschäftsprozessen wird durch zunehmende Komplexität und Datenvielfalt immer schwieriger
+- Alte Methoden - Ineffektiv: Interviews, Einsicht in ausgewählte Dokumente/Akten
+    - Interview-Partner haben auch keinen Überblick mehr über gesamten Prozess
+    - Stichproben für gesamte (riesige) Datenmenge wirklich aussagekräftig?
+- Methoden ungleich: Hoch-automatisierte Geschäftsprozesse werden manuell und händisch geprüft?
+- Heutige Softwarelösungen dafür (CAAT = Computer Assisted Audit Tools) nutzen hauptsächlich Eingabedaten und eine kleine Menge gespeichert Daten - Die gespeicherten Transaktionsdaten (Big Data) werden gar nicht beachtet
+- Die Richtigkeit der ermittelten Datenmodelle ist besonders wichtig
+    - Dazu werden z.B. Daten mit ihrer Wichtigkeit "verrechnet" und aufgewogen
+- Standard-Mining-Algorithmen: geordnete Ereignisse werden mit Auslösern/Fällen in Verbindung gesetzt
+    - Finanztransaktionsdaten aus ERP Systemen können dafür nicht genutzt werden und müssten für die Analyse vorbereitet werden - das widerspricht dem Process-Mining Ansatz
+- ... da gibt es auch nen coolen Algorithmus, vielleicht mal angucken ...
 
-
+# Auditing 2.0: Using Process Mining to Support Tomorrows's Auditor:
+[Quelle](https://www.researchgate.net/publication/224122373_Auditing_20_Using_Process_Mining_to_Support_Tomorrow's_Auditor)
 
 # Information and Software Technologies - Financial Process Mining Characteristics  (P. 209 - 219)
 Seite 209:
