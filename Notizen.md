@@ -285,3 +285,9 @@ Seite 219:
     - Activity name
     - Unique case id
     - Timestamp
+
+
+# Weitere Interessante Quellen
+- Z.B. interne Recherchen von der d.velop AG
+https://www.celonis.com/blog/introducing-ultimate-guide/
+https://www2.deloitte.com/de/de/pages/finance/articles/global-process-mining-survey-2021.html
